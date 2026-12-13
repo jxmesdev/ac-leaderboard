@@ -340,5 +340,20 @@
     "time_ms": 98585, 
     "track": "ks_laguna_seca", 
     "user": "James"
+  }, 
+  {
+    "car": "ks_mazda_mx5_cup", 
+    "config": "layout_int", 
+    "date": "2026-12-13T15:17:47Z", 
+    "source": "auto", 
+    "splits": [
+      179546, 
+      59742, 
+      81567
+    ], 
+    "telemetry": "telemetry/ks_black_cat_county__layout_int__ks_mazda_mx5_cup__daren__320855.json", 
+    "time_ms": 320855, 
+    "track": "ks_black_cat_county", 
+    "user": "Daren"
   }
 ]
