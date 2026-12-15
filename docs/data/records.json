@@ -142,20 +142,6 @@
   {
     "car": "ks_mazda_mx5_cup", 
     "config": "indy", 
-    "date": "2026-08-05T10:04:56Z", 
-    "source": "auto", 
-    "splits": [
-      31259, 
-      23041
-    ], 
-    "telemetry": "telemetry/ks_brands_hatch__indy__ks_mazda_mx5_cup__daren__54300.json", 
-    "time_ms": 54300, 
-    "track": "ks_brands_hatch", 
-    "user": "Daren"
-  }, 
-  {
-    "car": "ks_mazda_mx5_cup", 
-    "config": "indy", 
     "date": "2026-08-05T22:14:13Z", 
     "source": "auto", 
     "splits": [
@@ -384,6 +370,20 @@
     "telemetry": "telemetry/ks_black_cat_county__layout_int__ks_mazda_mx5_cup__daren__171944.json", 
     "time_ms": 171944, 
     "track": "ks_black_cat_county", 
+    "user": "Daren"
+  }, 
+  {
+    "car": "ks_mazda_mx5_cup", 
+    "config": "indy", 
+    "date": "2026-12-15T18:54:33Z", 
+    "source": "auto", 
+    "splits": [
+      31187, 
+      22847
+    ], 
+    "telemetry": "telemetry/ks_brands_hatch__indy__ks_mazda_mx5_cup__daren__54034.json", 
+    "time_ms": 54034, 
+    "track": "ks_brands_hatch", 
     "user": "Daren"
   }
 ]
